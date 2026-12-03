@@ -1,8 +1,8 @@
 """Validate YOLO image/label pairs and normalized bounding boxes."""
-import argparse
+
 from pathlib import Path
 import math
-
+import argparse
 
 def validate_dataset(dataset_dir: Path, tolerance: float = 1e-6):
     dataset_dir = Path(dataset_dir)

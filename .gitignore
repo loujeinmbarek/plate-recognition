@@ -23,3 +23,12 @@ weights/
 
 # IDE
 .vscode/
+
+# Generated datasets and model checkpoints
+data/
+models/
+*.pth
+*.cache
+
+# Generated comparison figures
+reports/figures/enhancement_comparison/

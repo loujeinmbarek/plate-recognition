@@ -1,8 +1,8 @@
-path: C:\Users\ribkh\plate-recognition/data/dataset
+path: C:/Users/wiwir/plate-recognition/data/yolo_dataset
 
-
-train: train
-val: test
+train: images/train
+val: images/val
+test: images/test
 
 nc: 1
 names:

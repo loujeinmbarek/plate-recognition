@@ -17,7 +17,7 @@ def main():
         epochs=50,
         imgsz=640,
         batch=4,
-        device="cpu",
+        device="0",
         workers=0,
         patience=15,
         pretrained=True,
